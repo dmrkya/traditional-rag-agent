@@ -1,0 +1,26 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and cache files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated vector database and local conversation storage
+chroma_db/
+*.sqlite
+*.sqlite3
+*.db
+
+# Source textbook PDF
+Griffiths.pdf
+
+# IDE and operating system files
+.idea/
+.DS_Store
+
+# Logs
+*.log
